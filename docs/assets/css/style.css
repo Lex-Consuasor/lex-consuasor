@@ -70,3 +70,16 @@ p { margin-bottom: 18px; color: var(--copy); }
 
 @media (max-width: 430px) { h1 { font-size: 2.25rem; }.hero-panel { padding: 26px; }.team-card { grid-template-columns: 1fr; }.team-monogram { height: 82px; width: 82px; }.service-list article { grid-template-columns: 42px 1fr; gap: 16px; }.button-row { align-items: flex-start; flex-direction: column; gap: 16px; } }
 
+
+/* MEDHA showcase */
+.medha-showcase { padding: 4.5rem 0; border-top: 1px solid rgba(15, 23, 42, 0.12); }
+.medha-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2.5rem; align-items: start; }
+.medha-tagline { font-weight: 600; margin: 0.25rem 0 0.9rem; }
+.medha-points { margin: 1.25rem 0 1.75rem; padding-left: 1.2rem; line-height: 1.7; }
+.medha-card { border: 1px solid rgba(15, 23, 42, 0.16); border-radius: 10px; overflow: hidden; background: #fff; }
+.medha-card-top { display: flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.15rem; border-bottom: 1px solid rgba(15, 23, 42, 0.1); font-size: 0.9rem; font-weight: 600; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #16a34a; }
+.medha-meta { margin: 0; padding: 1rem 1.15rem; display: grid; gap: 0.75rem; }
+.medha-meta dt { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.7; }
+.medha-meta dd { margin: 0.15rem 0 0; font-weight: 500; }
+.medha-shot-placeholder { margin: 0 1.15rem 1.15rem; padding: 2.5rem 1rem; text-align: center; border: 1px dashed rgba(15, 23, 42, 0.28); border-radius: 8px; font-size: 0.85rem; opacity: 0.8; }
